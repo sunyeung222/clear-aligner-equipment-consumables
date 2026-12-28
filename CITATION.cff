@@ -17,3 +17,13 @@ keywords:
   - direct-printed-aligners
   - dental-manufacturing
   - open-data
+doi: "10.5281/zenodo.25715734"
+version: "v0.1.0"
+date-released: "2026-12-28"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25715735"
+    description: "Version DOI for v0.1.0 (2026-12-28)"
+  - type: doi
+    value: "10.5281/zenodo.25715734"
+    description: "Concept DOI for all versions"

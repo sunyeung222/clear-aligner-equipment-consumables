@@ -1,5 +1,9 @@
 # clear-aligner-equipment-consumables
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25715734.svg)](https://doi.org/10.5281/zenodo.25715734)
+
+> **DOI**: concept DOI (all versions) [10.5281/zenodo.25715734](https://doi.org/10.5281/zenodo.25715734); v0.1.0 version DOI [10.5281/zenodo.25715735](https://doi.org/10.5281/zenodo.25715735). Cite the version DOI for the exact v0.1.0 release, or the concept DOI for the latest version.
+
 A curated, open-source database of equipment and consumables for clear aligner manufacturing — supporting both traditional thermoformed and direct-printed production routes.
 
 > **Disclaimer**: This repository is for research and educational purposes only. The tools and data provided are for information screening and do not constitute clinical recommendations, procurement advice, or endorsements. Use at your own discretion.
@@ -18,15 +22,15 @@ A curated, open-source database of equipment and consumables for clear aligner m
 
 | Category        | Total | Thermoformed | Direct-Printed | Shared |
 |-----------------|-------|--------------|----------------|--------|
-| Equipment       | 112   | 18           | 14             | 80     |
-| Consumables     | 95    | 44           | 20             | 31     |
-| Companies       | 108   | 26           | 9              | 73     |
-| Evidence Records| 164   | 55           | 30             | 79     |
+| Equipment       | 164   | 22           | 16             | 126    |
+| Consumables     | 138   | 58           | 27             | 53     |
+| Companies       | 142   | 30           | 12             | 100    |
+| Evidence Records| 231   | 81           | 71             | 79     |
 
 ## Quick Start
 
 ```bash
-# Local draft — repository not yet created on GitHub; clone URL will be added at launch.
+git clone https://github.com/sunyeung222/clear-aligner-equipment-consumables.git
 cd clear-aligner-equipment-consumables
 
 # Validate data integrity
@@ -57,10 +61,10 @@ python3 tools/select.py --table consumables --route direct_printed
   4. Add the DOI badge and `CITATION.cff` file **after** verification.
 
 - **Known Gaps**:  
-  - Company HQ countries: 68/108 still unknown  
-  - Public pricing: mostly unknown (equipment 2/112, consumables 9/95 with public price)  
-  - Direct-printed equipment depth (14) still thinner than shared (80)  
-  - Launch gate counts met 2026-12-28 (equipment 112≥60, consumables 95≥80, companies 108≥40, evidence 164≥100, validator pass); repository creation awaits maintainer decision — not yet uploaded.
+  - Company HQ countries: 61/142 still unknown  
+  - Public pricing: still incomplete (equipment 58/164, consumables 63/138 with public price)  
+  - Direct-printed equipment depth (16) still thinner than shared (126)  
+  - Launch gate counts met 2026-12-28 (equipment 164≥60, consumables 138≥80, companies 142≥40, evidence 231≥100, validator pass); repository published and v0.1.0 released 2026-12-28 with Zenodo DOI (see badge above).
 
 ## License
 

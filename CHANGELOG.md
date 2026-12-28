@@ -1,7 +1,13 @@
-```markdown
 # CHANGELOG
 
 ## Unreleased
+
+## v0.1.0 - 2026-12-28
+
+- First public release on GitHub (`sunyeung222/clear-aligner-equipment-consumables`, tag `v0.1.0`).
+- Archived on Zenodo: version DOI [10.5281/zenodo.25715735](https://doi.org/10.5281/zenodo.25715735); concept DOI (all versions) [10.5281/zenodo.25715734](https://doi.org/10.5281/zenodo.25715734).
+- Contents at release: equipment 164, consumables 138, companies 142, evidence 231; `scripts/validate.py` passes.
+
 
 - Batch3 expansion 2026-12-28: equipment 57→112, consumables 52→95, companies 64→108, evidence 103→164; launch-gate counts met, repo not yet created.
 
@@ -58,4 +64,3 @@
     - DOI **not yet assigned**; badge/CITATION doi **not yet added**
 
 > **Note**: This is a local draft. Do not publish until launch gate is fully satisfied and Zenodo integration is confirmed.
-```
