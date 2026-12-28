@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset or these tools, please cite them as below."
+title: "Clear Aligner Equipment and Consumables: Structured Open Database (Thermoformed Main Route, Direct-Printed Secondary Route)"
+abstract: >-
+  Source-cited structured data on clear aligner manufacturing equipment and
+  consumables, split into a thermoformed main route and a direct-printed
+  secondary route (plus shared records), with companies and literature
+  evidence tables and small Python validation/selection tools.
+  Research/education only; not a clinical or procurement recommendation.
+authors:
+  - alias: sunyeung222
+license: Apache-2.0
+keywords:
+  - clear-aligners
+  - orthodontics
+  - thermoforming
+  - direct-printed-aligners
+  - dental-manufacturing
+  - open-data

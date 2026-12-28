@@ -1,0 +1,4 @@
+# SYNTHETIC example data - not real products, for tool demonstration only
+product_name,company,category,route,source_url
+Synthetic Thermoformer X1,ExampleCo,thermoforming,thermoformed,https://example.invalid/synthetic
+Synthetic Direct Resin Y2,ExampleCo,direct_aligner_resin,direct_printed,https://example.invalid/synthetic
