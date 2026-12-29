@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parent.parent
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--table", choices=["equipment", "consumables"], default="equipment")
-    ap.add_argument("--route", choices=["thermoformed", "direct_printed", "shared", "all"], default="all")
+    ap.add_argument("--route", choices=["thermoformed", "direct_printed", "shared", "unknown", "all"], default="all")
     ap.add_argument("--category", default="")
     ap.add_argument("--keyword", default="")
     a = ap.parse_args()

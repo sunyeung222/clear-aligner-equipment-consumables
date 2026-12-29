@@ -3,7 +3,7 @@
 import csv, re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
-ROUTES = {"thermoformed", "direct_printed", "shared"}
+ROUTES = {"thermoformed", "direct_printed", "shared", "unknown"}  # unknown = route not stated in source (evidence only; see data-dictionary)
 errors = []
 def load(name, required, routed=True):
     path = ROOT / "data" / name
@@ -18,7 +18,7 @@ def load(name, required, routed=True):
             errors.append(f"{name} line {i}: source_url not http")
         if routed and r.get("route") not in ROUTES:
             errors.append(f"{name} line {i}: bad route {r.get('route')!r}")
-        if routed and r.get("verification_status") not in {"source_checked", "unknown"}:
+        if routed and r.get("verification_status") not in {"source_checked", "unknown", "verified", "partially_verified", "unverified"}:
             errors.append(f"{name} line {i}: bad verification_status")
         if routed and not re.match(r"^\d{4}-\d{2}-\d{2}$", r.get("accessed_date") or ""):
             errors.append(f"{name} line {i}: bad accessed_date")

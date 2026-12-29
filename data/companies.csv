@@ -1,81 +1,81 @@
 company_id,company,headquarters_country,route,product_lines,source_url,accessed_date,verification_status
 CP-001,3D Systems,USA,shared,direct_aligner_resin; model_resin; printer,https://3dsystems.com/3d-printers/nextdent-5100,2026-12-28,source_checked
 CP-002,3Shape,Denmark,shared,cad_software; intraoral_scanner; model_scanner,https://3shape.com/en/contact-us,2026-12-28,source_checked
-CP-003,Ackuretta,unknown,shared,direct_aligner_printer; model_resin; printer_consumable,https://ackuretta.com/products/sol-se-dental-3d-printer,2026-12-28,source_checked
+CP-003,Ackuretta,unknown,shared,printer; model_resin; printer_consumable,https://ackuretta.com/products/sol-se-dental-3d-printer,2026-12-28,source_checked
 CP-004,Align Technology,United States,shared,intraoral_scanner,https://global.itero.com/products/itero_element,2026-12-28,source_checked
 CP-005,American Orthodontics,United States,thermoformed,thermoforming_film,https://americanortho.com/about-us/news/american-orthodontics-introduces-moisture-tolerant-thermoplastic-material,2026-12-28,source_checked
 CP-006,ArchForm,Sweden,thermoformed,cad_software; cutting_finishing,https://archform.com/software,2026-12-28,source_checked
-CP-007,Asiga,Australia,shared,direct_aligner_resin; model_resin; printer; wash_cure,https://asiga.com/products/printers/max_series/max,2026-12-28,source_checked
+CP-007,Asiga,Australia,shared,model_resin; printer; wash_cure,https://asiga.com/products/printers/max_series/max,2026-12-28,source_checked
 CP-008,Bay Materials,United States,thermoformed,thermoforming_film,http://zenduradental.com/pages/frontpage,2026-12-28,source_checked
 CP-009,Bay Materials LLC,United States,thermoformed,thermoforming_film,https://prnewswire.com/news-releases/bay-materials-announces-zendura-flx-thermoformable-material-for-orthodontic-clear-aligner-therapy-appliances-300756563.html,2026-12-28,source_checked
 CP-010,Blue Sky Bio,United States,shared,cad_software,https://blueskyplan.com/download,2026-12-28,source_checked
 CP-011,Carestream Dental,unknown,shared,intraoral_scanner,https://lp.carestreamdental.com/03-23034-Carestream-Dental-CS-3800-Landing-Page.html,2026-12-28,source_checked
 CP-012,Coltene,Switzerland,shared,cleaning_packaging,https://products.coltene.com/EN/US/media/DOC_BRO_31465B-02-19-EN-BioSonic-UC150-NAM_IND.pdf?sprache=EN,2026-12-28,source_checked
-CP-013,CureUV,United States,direct_printed,direct_post_cure,https://cureuv.com/products/cureuv-prodex-53-led-curing-oven,2026-12-28,source_checked
+CP-013,CureUV,United States,shared,wash_cure,https://cureuv.com/products/cureuv-prodex-53-led-curing-oven,2026-12-28,source_checked
 CP-014,DEXIS,United States,shared,intraoral_scanner,https://dexis.com/en-eu/dexis-is-3800,2026-12-28,source_checked
 CP-015,DMU GmbH,Austria,thermoformed,cutting_finishing,https://dmu-gmbh.at/en/products,2026-12-28,source_checked
 CP-016,DOF Lab,South Korea,shared,model_scanner,http://doflab.com/about,2026-12-28,source_checked
 CP-017,Dental Care Pack,China,shared,packaging_label,https://dentalcarepack.com/about,2026-12-28,source_checked
-CP-018,Dentsply Sirona,United States,thermoformed,intraoral_scanner; thermoforming_film,https://dentsplysirona.com/en/company/contact.html,2026-12-28,source_checked
-CP-019,Detax,Germany,shared,direct_aligner_resin; model_resin,https://detax.com/imprint,2026-12-28,source_checked
-CP-020,Dreve,Germany,shared,direct_aligner_resin; model_resin; thermoforming; thermoforming_film; wash_cure,https://dentamid.dreve.de/en/products/3d-print/pcu-led,2026-12-28,source_checked
-CP-021,EnvisionTEC,Germany,shared,direct_aligner_resin; model_resin; printer; wash_cure,https://envisiontec.com/3d-printing-industries/medical/dental/partial-denture-frameworks,2026-12-28,source_checked
+CP-018,Dentsply Sirona,United States,shared,intraoral_scanner; thermoforming_film,https://dentsplysirona.com/en/company/contact.html,2026-12-28,source_checked
+CP-019,Detax,Germany,shared,dental_print_resin; model_resin,https://detax.com/imprint,2026-12-28,source_checked
+CP-020,Dreve,Germany,shared,splint_resin; model_resin; thermoforming; thermoforming_film; wash_cure,https://dentamid.dreve.de/en/products/3d-print/pcu-led,2026-12-28,source_checked
+CP-021,EnvisionTEC,Germany,shared,splint_resin; surgical_guide_resin; model_resin; printer; wash_cure,https://envisiontec.com/3d-printing-industries/medical/dental/partial-denture-frameworks,2026-12-28,source_checked
 CP-022,Erkodent,Australia,thermoformed,thermoforming; thermoforming_film,https://erkodent.de/en/products/thermoforming-units,2026-12-28,source_checked
 CP-023,FORESTADENT,unknown,thermoformed,thermoforming_film,https://forestadent.com/en/products-solutions/thermoforming-technique/track-thermoforming-foils,2026-12-28,source_checked
 CP-024,First Dental Supplies,Brazil,shared,finishing,https://firstdentalsupplies.com/collections/clinical-supplies/products/clear-aligner-adjusting-polishing-system,2026-12-28,source_checked
-CP-025,Formlabs,United States,shared,direct_aligner_resin; model_resin; printer; printer_consumable; wash_cure,https://dental.formlabs.com/products/tech-specs,2026-12-28,source_checked
+CP-025,Formlabs,United States,shared,splint_resin; model_resin; printer; printer_consumable; wash_cure,https://dental.formlabs.com/products/tech-specs,2026-12-28,source_checked
 CP-026,Fussen,China,shared,intraoral_scanner,https://en.fussengroup.com/contact,2026-12-28,source_checked
 CP-027,Gima S.p.A.,Italy,shared,cleaning_packaging,https://gimaitaly.com/Prodotti/sterilization-1266/thermosealing-machines-1502/gima-gd-301-evo-sealing-machine-complete-35929,2026-12-28,source_checked
 CP-028,Graphy,unknown,direct_printed,direct_post_cure,https://itgraphy.com/en/hardware/nitrogen-curing,2026-12-28,source_checked
 CP-029,Graphy Inc.,South Korea,direct_printed,direct_aligner_resin,https://forestadent.com/en/products-solutions/3d-printing-world/graphy,2026-12-28,source_checked
 CP-030,Great Lakes Dental Technologies,United States,thermoformed,thermoforming_film,https://greatlakesdentaltech.com/about,2026-12-28,source_checked
-CP-031,HeyGears,unknown,thermoformed,model_resin; printer,https://heygears.com/hardware/A2D,2026-12-28,source_checked
+CP-031,HeyGears,unknown,shared,model_resin; printer,https://heygears.com/hardware/A2D,2026-12-28,source_checked
 CP-032,HuFriedyGroup,unknown,shared,packaging_label,https://hufriedygroup.com/en/sterilization-pouches/bagette-self-sealing-sterilization-pouches,2026-12-28,source_checked
 CP-033,IMMT,unknown,direct_printed,direct_aligner_resin,https://3digital.eu/products/graphy-tera-harz-tc-85dac-direct-aligner-resin,2026-12-28,source_checked
 CP-034,Invisalign,United States,shared,packaging_label,https://shop.invisalign.com/products/invisalign-aligner-case-black,2026-12-28,source_checked
 CP-035,Jaypee Dent,India,shared,finishing,https://jaypeedent.com/contact-us,2026-12-28,source_checked
 CP-036,Keystone,United States,thermoformed,thermoforming_film,https://durodent.com.au/Keystone-Pro-Form-Hard-Splint-Material-1.0mm-Clear-Square-25-Pack-9615060,2026-12-28,source_checked
-CP-037,Keystone Industries,USA,shared,direct_aligner_resin; model_resin,https://keyprint.keystoneindustries.com/keymodel-ultra,2026-12-28,source_checked
+CP-037,Keystone Industries,USA,shared,splint_resin; model_resin,https://keyprint.keystoneindustries.com/keymodel-ultra,2026-12-28,source_checked
 CP-038,Kulzer,Germany,shared,cleaning_disinfection,https://kulzer.com/en/en/products/cara-print-clean-pro.html,2026-12-28,source_checked
 CP-039,Leone s.p.a.,Italy,thermoformed,thermoforming_film,https://leone.it/en/assets/php/scarica.php?f=/download/EN/Biocompatible+Thermoforming+Material.pdf,2026-12-28,source_checked
 CP-040,LuxCreo,United States,direct_printed,direct_aligner_printer; direct_aligner_resin; direct_post_cure,https://luxcreo.com/contact,2026-12-28,source_checked
 CP-041,Maestro 3D,Italy,shared,cad_software,https://maestro3d.com/en/contact.aspx,2026-12-28,source_checked
 CP-042,Maikuro Technologies,unknown,thermoformed,thermoforming_film,https://maikurotechnologies.com/retainer-and-aligner-material,2026-12-28,source_checked
 CP-043,Medit,South Korea,shared,intraoral_scanner; model_scanner,https://info.medit.com/product-support,2026-12-28,source_checked
-CP-044,Mogassam,United States,direct_printed,direct_aligner_printer,https://mogassam.com/contact,2026-12-28,source_checked
+CP-044,Mogassam,United States,shared,printer,https://mogassam.com/contact,2026-12-28,source_checked
 CP-045,Nexa3D,Germany,shared,printer,https://nexa3d.com/nexa3d-expands-ultrafast-3d-printing-accessibility-with-xip-desktop-3d-printer,2026-12-28,source_checked
 CP-046,OnyxCeph,France,shared,cad_software,https://onyxceph.fr/en,2026-12-28,source_checked
 CP-047,PTS Lab,United Arab Emirates,shared,qc_metrology,https://ptslab.ae/product/cometech-clear-aligners-testing-machine-5-kg-dental-orthodontic-appliance-deformation-tester,2026-12-28,source_checked
 CP-048,Panda Scanner,unknown,shared,intraoral_scanner,https://panda-scanner.com,2026-12-28,source_checked
 CP-049,Prismlab,China,shared,printer,https://prismlab.com/contact-us,2026-12-28,source_checked
-CP-050,Rapid Shape,Germany,thermoformed,model_resin; printer,https://rapidshape.de/en/products/dental/pro-30-dental,2026-12-28,source_checked
+CP-050,Rapid Shape,Germany,shared,model_resin; printer,https://rapidshape.de/en/products/dental/pro-30-dental,2026-12-28,source_checked
 CP-051,RayForm,China,shared,laser_marking,https://rayformtech.com/post-processing-systems.html,2026-12-28,source_checked
 CP-052,SHINING 3D Dental,China,shared,intraoral_scanner,https://shining3ddental.com/en/contact-us,2026-12-28,source_checked
 CP-053,STRATO3D,Italy,shared,printer_consumable,https://strato3d.it/en/policies/contact-information,2026-12-28,source_checked
 CP-054,Scheu Dental,Germany,thermoformed,cutting_finishing; thermoforming; thermoforming_film,https://scheu-dental.com/en/products/laborgeraete/tiefziehtechnik/biostarr-4-aligner,2026-12-28,source_checked
-CP-055,Shining 3D,China,thermoformed,model_resin; printer,http://en.shining3d.com/about_contact.html,2026-12-28,source_checked
+CP-055,Shining 3D,China,shared,model_resin; printer,http://en.shining3d.com/about_contact.html,2026-12-28,source_checked
 CP-056,Smart Optics,Germany,shared,model_scanner,https://smartoptics.de/en/dental/scanner/smart-optics-mini,2026-12-28,source_checked
 CP-057,SoftSmile,United States,shared,cad_software,https://vision.softsmile.com,2026-12-28,source_checked
-CP-058,SprintRay,United States,thermoformed,model_resin; printer; printer_consumable; wash_cure,https://sprintray.com/pro2-dental-3d-printer,2026-12-28,source_checked
-CP-059,SprintRay Inc.,United States,direct_printed,direct_aligner_resin,https://cdn.sprintray.com/3dprint-nightguards,2026-12-28,source_checked
+CP-058,SprintRay,United States,shared,model_resin; printer; printer_consumable; wash_cure,https://sprintray.com/pro2-dental-3d-printer,2026-12-28,source_checked
+CP-059,SprintRay Inc.,United States,direct_printed,retainer_resin,https://cdn.sprintray.com/3dprint-nightguards,2026-12-28,source_checked
 CP-060,Stratasys,United States,shared,printer,https://stratasys.com/en/contact-us/office-locations,2026-12-28,source_checked
-CP-061,UNIZ,unknown,direct_printed,direct_aligner_printer,https://uniz.com/eu_en/nbee.html,2026-12-28,source_checked
+CP-061,UNIZ,unknown,shared,printer,https://uniz.com/eu_en/nbee.html,2026-12-28,source_checked
 CP-062,XAligner Lab,unknown,shared,packaging_label,https://xalignerlab.com/our-solutions,2026-12-28,source_checked
 CP-063,exocad,Germany,shared,cad_software,https://exocad.com/our-products/dentalcad/modules,2026-12-28,source_checked
 CP-064,uLab Systems,United States,shared,cad_software,https://ulabsystems.com/udesign,2026-12-28,source_checked
 CP-065,3M,United States,shared,attachment_bonding,https://3m.com/3M/en_US/p/d/b00007525,2026-12-28,source_checked
 CP-066,BART MEDICAL S.R.L.,Italy,shared,finishing,https://bartmedical.com/ifu/scissors.html,2026-12-28,source_checked
-CP-067,BEGO,Germany,shared,direct_aligner_resin; model_resin,https://usa.bego.com/product/varseowax-model,2026-12-28,source_checked
+CP-067,BEGO,Germany,shared,splint_resin; model_resin,https://usa.bego.com/product/varseowax-model,2026-12-28,source_checked
 CP-068,Bio-Art,unknown,thermoformed,thermoforming; thermoforming_film,http://bioart.com.br/categorias/plastificadora-e-placas,2026-12-28,source_checked
 CP-069,Buffalo Dental Manufacturing Co. Inc.,unknown,thermoformed,thermoforming,https://buffalodental.com/shop/tray-vac-vacuum-former,2026-12-28,source_checked
-CP-070,Carbon,unknown,thermoformed,model_resin,https://carbon3d.com/materials/dpu,2026-12-28,source_checked
+CP-070,Carbon,unknown,shared,model_resin,https://carbon3d.com/materials/dpu,2026-12-28,source_checked
 CP-071,CarePac,United States,shared,packaging_label,https://carepac.com/product/blank-aligner-pouches-4x6-100-pack,2026-12-28,source_checked
 CP-072,Coherent,United States,shared,laser_marking,https://coherent.com/machines-systems/laser-marking-engraving/powerline-series,2026-12-28,source_checked
 CP-073,"Coherz Technologies Co., Ltd.",China,thermoformed,cutting_finishing,https://en.coherz.com/equip/8.html,2026-12-28,source_checked
 CP-074,ETEC,unknown,shared,printer,https://etec.desktopmetal.com/product/x8k,2026-12-28,source_checked
 CP-075,Elma,Germany,shared,cleaning_packaging,https://elma-ultrasonic.be/en/products/elmasonic-p-60h,2026-12-28,source_checked
 CP-076,Emerson,United States,shared,cleaning_packaging,https://emerson.com/en-us/catalog/branson-bransonic-cpx8800,2026-12-28,source_checked
-CP-077,Envisiontec GmbH,unknown,direct_printed,direct_aligner_resin,https://fda.innolitics.com/device/K201173.md,2026-12-28,source_checked
+CP-077,Envisiontec GmbH,unknown,shared,splint_resin,https://fda.innolitics.com/device/K201173.md,2026-12-28,source_checked
 CP-078,Euronda,Italy,shared,cleaning_packaging,https://prosystem.euronda.com/product/euroseal,2026-12-28,source_checked
 CP-079,FOBA,Germany,shared,laser_marking,https://fobalaser.com/products/laser-marking-system/fiber-laser-marker-pulsed-cw/y0200-s,2026-12-28,source_checked
 CP-080,GC Orthodontics,unknown,shared,attachment_bonding,https://gc.dental/ortho/en-EU/products/alignerconnect,2026-12-28,source_checked
@@ -102,9 +102,9 @@ CP-100,TRUMPF,unknown,shared,laser_marking,https://trumpf.com/en_US/products/las
 CP-101,Taglus,India,thermoformed,thermoforming_film,https://taglus.com/taglus-premium,2026-12-28,source_checked
 CP-102,Trotec,Austria,shared,laser_marking,https://troteclaser.com/en/laser-machines/laser-marking-machine-speedmarker,2026-12-28,source_checked
 CP-103,UnionTech,China,shared,printer,http://uniontech3d.com/products/d600-orthodontics-sla-printer,2026-12-28,source_checked
-CP-104,VOCO,Germany,shared,direct_aligner_resin; model_resin,https://voco.dental/in/digital/material/3d-printing-material/v-print-model-2-0.aspx,2026-12-28,source_checked
+CP-104,VOCO,Germany,shared,splint_resin; model_resin,https://voco.dental/in/digital/material/3d-printing-material/v-print-model-2-0.aspx,2026-12-28,source_checked
 CP-105,W&H,Austria,shared,cleaning_packaging,https://wh.com/en_global/dental-products/sterilization-hygienic-maintenance/accessories/seal2,2026-12-28,source_checked
-CP-106,Whip Mix,unknown,thermoformed,model_resin,https://whipmix.com/3d-resins/verimodel-ap,2026-12-28,source_checked
+CP-106,Whip Mix,unknown,shared,model_resin,https://whipmix.com/3d-resins/verimodel-ap,2026-12-28,source_checked
 CP-107,ZEISS,Germany,shared,qc_metrology,https://zeiss.com/metrology/us/systems/optical-3d/3d-scanning/atos/atos-q.html,2026-12-28,source_checked
 CP-108,imes-icore,Germany,shared,cutting_finishing,https://imes-icore.com/dental/dental-lab/coritec-350i-series,2026-12-28,source_checked
 CP-109,Savaria-Dent Kft. (Switzerland),unknown,shared,qc_metrology,https://savariadent.hu/en/product/machines-devices/interproximal-reduction-systems/dentasonic-measuring-gauge,2026-12-28,source_checked
@@ -130,13 +130,13 @@ CP-128,Pac-Dent,unknown,shared,dental_print_resin,https://pac-dent.com/product/r
 CP-129,saremco,unknown,shared,dental_print_resin,https://saremco.ch/en/products/saremco-print-denturetec,2026-12-28,source_checked
 CP-130,pro3dure,unknown,shared,model_resin,https://pro3dure.com/en/printodent-gr-13-model/D1000352,2026-12-28,source_checked
 CP-131,Liqcreate,unknown,shared,model_resin,https://liqcreate.com/product/premium-model,2026-12-28,source_checked
-CP-132,HARZ Labs,unknown,direct_printed,direct_aligner_resin,https://harzlabs.com/products/materialy/dental-clear-pro.html,2026-12-28,source_checked
+CP-132,HARZ Labs,unknown,shared,model_resin,https://harzlabs.com/products/materialy/dental-clear-pro.html,2026-12-28,source_checked
 CP-133,GC America,unknown,shared,dental_print_resin,https://gc.dental/america/products/digital/3d-printing/gc-temp-print,2026-12-28,source_checked
 CP-134,"YAMAHACHI DENTAL MFG., CO.",unknown,shared,model_resin,https://yamahachi-dental.co.jp/en/products/trindy-model,2026-12-28,source_checked
 CP-135,3Dresyns,unknown,shared,dental_print_resin,https://3dresyns.com/products/od-clear-tf-ultp-foldable-aligner-resin,2026-12-28,source_checked
-CP-136,"Aidite (Qinhuangdao) Technology Co., Ltd.",unknown,direct_printed,direct_aligner_resin,https://gro3x.com/products/aidite-splint-2-0-resin,2026-12-28,source_checked
+CP-136,"Aidite (Qinhuangdao) Technology Co., Ltd.",unknown,shared,splint_resin,https://gro3x.com/products/aidite-splint-2-0-resin,2026-12-28,source_checked
 CP-137,PioCreat 3D,unknown,shared,dental_print_resin,https://anycubic.biz/surgical-guide-resin-transparent,2026-12-28,source_checked
-CP-138,Senertek,unknown,direct_printed,direct_aligner_resin,https://senertek.store/product-page/senertek-splint-flex-resin-comfortable-flexibility,2026-12-28,source_checked
+CP-138,Senertek,unknown,shared,splint_resin,https://senertek.store/product-page/senertek-splint-flex-resin-comfortable-flexibility,2026-12-28,source_checked
 CP-139,Scheu Dental GmbH,unknown,thermoformed,thermoforming_film,https://scheu-dental.com/fileadmin/six/4391544_Datasheet-HARDCAST.pdf,2026-12-28,source_checked
 CP-140,Ortho Technology,unknown,shared,thermoforming_film,https://orthotechnology.com/shop/lab-supplies/clear-advantage-retainer-material/clear-advantage-series-i-clear-retainer-material-ii-040,2026-12-28,source_checked
 CP-141,Magnum Ortho,unknown,shared,finishing,https://magnumortho.com/products/aligner-scissors,2026-12-28,source_checked

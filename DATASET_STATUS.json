@@ -1,0 +1,173 @@
+{
+  "dataset_id": "clear-aligner-equipment-consumables",
+  "dataset_name": "Clear Aligner Equipment and Consumables: Structured Open Database (Thermoformed Main Route, Direct-Printed Secondary Route)",
+  "schema_version": null,
+  "schema_version_note": "No schema version is declared in this repository yet.",
+  "dataset_version": "0.1.0",
+  "git_commit": "647f356",
+  "git_commit_note": "Last pushed commit recorded in scripts/status.py CONFIG (short hash as audited); a status file cannot contain the hash of the commit that introduces it. Update CONFIG after each push and regenerate.",
+  "local_git_head": null,
+  "zenodo_concept_doi": "10.5281/zenodo.25715734",
+  "zenodo_version_doi": "10.5281/zenodo.25715735",
+  "generated_at": "2026-12-30T04:34:21+08:00",
+  "generated_by": "scripts/status.py (counts computed from data/*.csv)",
+  "tables": [
+    {
+      "name": "companies",
+      "file": "data/companies.csv",
+      "columns": [
+        "company_id",
+        "company",
+        "headquarters_country",
+        "route",
+        "product_lines",
+        "source_url",
+        "accessed_date",
+        "verification_status"
+      ],
+      "rows": 142,
+      "unique_rows": 142,
+      "first_field": "company_id",
+      "first_field_unique": 142,
+      "empty_cells": 0,
+      "unknown_cells": 61,
+      "completeness": 1.0,
+      "core_included": true
+    },
+    {
+      "name": "consumables",
+      "file": "data/consumables.csv",
+      "columns": [
+        "consumable_id",
+        "product_name",
+        "company",
+        "category",
+        "route",
+        "key_specs",
+        "intended_use",
+        "price_public",
+        "source_url",
+        "accessed_date",
+        "verification_status"
+      ],
+      "rows": 141,
+      "unique_rows": 141,
+      "first_field": "consumable_id",
+      "first_field_unique": 141,
+      "empty_cells": 0,
+      "unknown_cells": 133,
+      "completeness": 1.0,
+      "core_included": true
+    },
+    {
+      "name": "data-dictionary",
+      "file": "data/data-dictionary.csv",
+      "columns": [
+        "table",
+        "field",
+        "description_en",
+        "description_zh",
+        "unit",
+        "allowed_values",
+        "unknown_semantics",
+        "source_requirement"
+      ],
+      "rows": 43,
+      "unique_rows": 43,
+      "first_field": "table",
+      "first_field_unique": 4,
+      "empty_cells": 0,
+      "unknown_cells": 0,
+      "completeness": 1.0,
+      "core_included": false
+    },
+    {
+      "name": "equipment",
+      "file": "data/equipment.csv",
+      "columns": [
+        "equipment_id",
+        "product_name",
+        "company",
+        "category",
+        "route",
+        "key_specs",
+        "intended_use",
+        "price_public",
+        "source_url",
+        "accessed_date",
+        "verification_status"
+      ],
+      "rows": 164,
+      "unique_rows": 164,
+      "first_field": "equipment_id",
+      "first_field_unique": 164,
+      "empty_cells": 0,
+      "unknown_cells": 178,
+      "completeness": 1.0,
+      "core_included": true
+    },
+    {
+      "name": "evidence",
+      "file": "data/evidence.csv",
+      "columns": [
+        "evidence_id",
+        "study",
+        "authors",
+        "year",
+        "design",
+        "route",
+        "topic",
+        "sample_size",
+        "key_finding",
+        "doi",
+        "source_url",
+        "accessed_date",
+        "verification_status"
+      ],
+      "rows": 324,
+      "unique_rows": 324,
+      "first_field": "evidence_id",
+      "first_field_unique": 324,
+      "empty_cells": 0,
+      "unknown_cells": 63,
+      "completeness": 1.0,
+      "core_included": true
+    }
+  ],
+  "total_record_count": 814,
+  "core_record_count": 771,
+  "core_definition": "Sum of rows over all data/*.csv business tables, excluding glossary.csv and data-dictionary.csv. This is a record count across tables of different kinds (entities, evidence, regulatory records, reference rows), not a count of unique entities.",
+  "core_tables": [
+    "companies",
+    "consumables",
+    "equipment",
+    "evidence"
+  ],
+  "excluded_from_core": [
+    "data-dictionary"
+  ],
+  "unknown_cells_total": 435,
+  "unique_entity_estimate": null,
+  "unique_entity_estimate_method": "Not estimated: tables have no stable cross-table entity IDs yet, so a unique-entity total would be false precision. Per-table first_field_unique is reported as the only defensible approximation.",
+  "last_pushed_at": "2026-12-28T21:05:00+08:00",
+  "last_verified_at": null,
+  "last_verified_note": "Sample-based source re-verification (spot-check) has not been run yet; scripts/validate.py checks structure, not source truth.",
+  "update_status": "accumulating",
+  "update_status_definition": "accumulating = local table row counts differ from the last-pushed snapshot in CONFIG; pushed = local counts match that snapshot. Row counts only: same-count edits are not detected.",
+  "local_vs_online": {
+    "online_snapshot_at": "2026-12-28T21:41:00+08:00",
+    "online_snapshot_source": "Phase 1 audit 2026-12-28: GitHub main row counts read via connector, local and online identical at snapshot",
+    "row_diff_local_minus_online": {
+      "companies": 0,
+      "consumables": 3,
+      "data-dictionary": 0,
+      "equipment": 0,
+      "evidence": 93
+    },
+    "tables_ahead_or_behind": {
+      "consumables": 3,
+      "evidence": 93
+    },
+    "summary": "Local copy is ahead of the last pushed snapshot; unpushed records are accumulating locally."
+  }
+}

@@ -3,10 +3,10 @@ equipment.csv,equipment_id,Stable record ID,稳定记录编号,—,free text / u
 equipment.csv,product_name,Product name as sourced,来源注明的产品名,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 equipment.csv,company,Manufacturer/company as sourced,厂家/公司,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 equipment.csv,category,Manufacturing-chain category,制造链类别,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
-equipment.csv,route,thermoformed (main) / direct_printed (secondary) / shared,路线：热成型主线/直印副线/共用,—,route: thermoformed|direct_printed|shared,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
+equipment.csv,route,thermoformed (main) / direct_printed (secondary) / shared,路线：热成型主线/直印副线/共用,—,route: thermoformed|direct_printed|shared|unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 equipment.csv,key_specs,Public specs copied from source; unknown if unverified,公开规格，未核实写 unknown,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 equipment.csv,intended_use,Intended use as sourced,用途,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
-equipment.csv,price_public,"Public list price with currency/date if sourced, else unknown",公开标价，无则 unknown,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
+equipment.csv,price_public,"Public list price with currency, only if the amount+currency appear on the source_url page as fetched; else unknown (link retained)",公开标价，无则 unknown,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 equipment.csv,source_url,Checkable public source URL,可核来源链接,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 equipment.csv,accessed_date,Date source was checked,核源日期,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 equipment.csv,verification_status,source_checked or unknown,核源状态,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
@@ -14,17 +14,17 @@ consumables.csv,consumable_id,Stable record ID,稳定记录编号,—,free text 
 consumables.csv,product_name,Product name as sourced,产品名,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 consumables.csv,company,Manufacturer/company,厂家/公司,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 consumables.csv,category,Consumable category,耗材类别,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
-consumables.csv,route,thermoformed / direct_printed / shared,路线,—,route: thermoformed|direct_printed|shared,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
+consumables.csv,route,thermoformed / direct_printed / shared,路线,—,route: thermoformed|direct_printed|shared|unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 consumables.csv,key_specs,Public specs; unknown if unverified,公开规格,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 consumables.csv,intended_use,Intended use as sourced,用途,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
-consumables.csv,price_public,Public list price or unknown,公开标价或 unknown,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
+consumables.csv,price_public,"Public list price with currency, only if the amount+currency appear on the source_url page as fetched; else unknown (link retained)",公开标价或 unknown,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 consumables.csv,source_url,Checkable public source URL,来源链接,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 consumables.csv,accessed_date,Date checked,核源日期,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 consumables.csv,verification_status,source_checked or unknown,核源状态,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 companies.csv,company_id,Stable record ID,编号,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 companies.csv,company,Company name,公司名,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 companies.csv,headquarters_country,"HQ country only if sourced, else unknown",总部国家，未核 unknown,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
-companies.csv,route,"Dominant route of sourced products, else shared",主导路线,—,route: thermoformed|direct_printed|shared,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
+companies.csv,route,"Dominant route of sourced products, else shared",主导路线,—,route: thermoformed|direct_printed|shared|unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 companies.csv,product_lines,Categories of sourced products in this dataset,本库已收产品类别,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 companies.csv,source_url,Public source URL,来源链接,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 companies.csv,accessed_date,Date checked,核源日期,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
@@ -34,11 +34,11 @@ evidence.csv,study,Study title,研究标题,—,free text / unknown,unknown = no
 evidence.csv,authors,Author string,作者,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 evidence.csv,year,Publication year,年份,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 evidence.csv,design,"Study design from abstract, else unknown",研究设计,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
-evidence.csv,route,thermoformed / direct_printed / shared,路线,—,route: thermoformed|direct_printed|shared,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
+evidence.csv,route,thermoformed / direct_printed / shared / unknown (unknown = manufacturing route not stated in abstract; topic notes it),路线,—,route: thermoformed|direct_printed|shared|unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 evidence.csv,topic,Query cluster topic,主题簇,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 evidence.csv,sample_size,"Sample size from abstract, else unknown",样本量,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 evidence.csv,key_finding,"One-sentence finding from abstract, else unknown",主要发现,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 evidence.csv,doi,DOI,DOI,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 evidence.csv,source_url,DOI URL,DOI 链接,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
 evidence.csv,accessed_date,Date checked,核源日期,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
-evidence.csv,verification_status,source_checked or unknown,核源状态,—,free text / unknown,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
+evidence.csv,verification_status,verified = Europe PMC abstract retrieved and title/route/topic checked against it; partially_verified = DOI resolves but no abstract retrieved; unverified = DOI not resolved,核源状态,—,verified|partially_verified|unverified,unknown = not verified from source; never guessed,public manufacturer/regulator/standard/literature source
