@@ -15,8 +15,8 @@ manufacturing-chain database for clear aligners — equipment, consumables,
 companies and evidence for the thermoformed main route and the
 direct-printed secondary route, with shared items counted separately and
 never merged into main-route size: 164 equipment records,
-141 consumable records, 142 companies, 324 evidence records and
-43 field definitions — 814 records in total (771 core records, excluding
+141 consumable records, 142 companies, 394 evidence records and
+43 field definitions — 884 records in total (841 core records, excluding
 the data dictionary). Every record carries `source_url`, `accessed_date`
 and `verification_status`; unverified values, and prices without a sourced
 public listing, are `unknown`, never guessed. Research and education
@@ -26,8 +26,8 @@ only — not clinical or procurement advice.
 为准，由 `scripts/status.py` 生成、并由 `scripts/check_readme_counts.py`
 与本 README 对账）：** 隐形矫治器制造产业链数据库，覆盖热成型主线与
 直接打印副线的设备、耗材、厂商与证据，`shared` 共用项单独计、
-不并入主线条数：设备 164 条、耗材 141 条、厂商 142 家、证据 324 条、
-字段定义 43 条，总计 814 条（核心 771 条，不含数据字典）。每条带
+不并入主线条数：设备 164 条、耗材 141 条、厂商 142 家、证据 394 条、
+字段定义 43 条，总计 884 条（核心 841 条，不含数据字典）。每条带
 `source_url`、`accessed_date` 与 `verification_status`；查不到的值与
 无公开标价出处的价格一律 `unknown`，绝不编造。仅供研究学习，
 不可直接用于临床，也不是采购推荐。
@@ -49,7 +49,7 @@ only — not clinical or procurement advice.
 | Equipment       | 164   | 23           | 9              | 132    |
 | Consumables     | 141   | 60           | 10             | 71     |
 | Companies       | 142   | 23           | 5              | 114    |
-| Evidence Records| 324   | 65           | 52             | 206 (+1 route unknown) |
+| Evidence Records| 394   | 87           | 53             | 253 (+1 route unknown) |
 
 ## Quick Start
 
@@ -88,7 +88,7 @@ python3 tools/select.py --table consumables --route direct_printed
   - Company HQ countries: 61/142 still unknown  
   - Public pricing: only prices whose amount+currency appear on the record's own `source_url` page are kept (equipment 2/164, consumables 16/141 after the 2026-12-28 source-chain clean; other prices set to `unknown`, links retained)  
   - Direct-printed equipment depth (9) still thinner than shared (132)  
-  - Launch gate counts met 2026-12-28 (equipment 164≥60, consumables 141≥80, companies 142≥40, evidence 324≥100 after removing 62 irrelevant/duplicate evidence records in the 2026-12-28 clean, validator pass); repository published and v0.1.0 released 2026-12-28 with Zenodo DOI (see badge above).
+  - Launch gate counts met 2026-12-28 (equipment 164≥60, consumables 141≥80, companies 142≥40, evidence 394≥100 after removing 62 irrelevant/duplicate evidence records in the 2026-12-28 clean, validator pass); repository published and v0.1.0 released 2026-12-28 with Zenodo DOI (see badge above).
 
 ## License
 

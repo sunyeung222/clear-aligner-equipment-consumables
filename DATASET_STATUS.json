@@ -9,7 +9,7 @@
   "local_git_head": null,
   "zenodo_concept_doi": "10.5281/zenodo.25715734",
   "zenodo_version_doi": "10.5281/zenodo.25715735",
-  "generated_at": "2026-12-30T04:34:21+08:00",
+  "generated_at": "2026-12-31T13:43:40+08:00",
   "generated_by": "scripts/status.py (counts computed from data/*.csv)",
   "tables": [
     {
@@ -124,18 +124,18 @@
         "accessed_date",
         "verification_status"
       ],
-      "rows": 324,
-      "unique_rows": 324,
+      "rows": 394,
+      "unique_rows": 394,
       "first_field": "evidence_id",
-      "first_field_unique": 324,
+      "first_field_unique": 394,
       "empty_cells": 0,
       "unknown_cells": 63,
       "completeness": 1.0,
       "core_included": true
     }
   ],
-  "total_record_count": 814,
-  "core_record_count": 771,
+  "total_record_count": 884,
+  "core_record_count": 841,
   "core_definition": "Sum of rows over all data/*.csv business tables, excluding glossary.csv and data-dictionary.csv. This is a record count across tables of different kinds (entities, evidence, regulatory records, reference rows), not a count of unique entities.",
   "core_tables": [
     "companies",
@@ -162,11 +162,11 @@
       "consumables": 3,
       "data-dictionary": 0,
       "equipment": 0,
-      "evidence": 93
+      "evidence": 163
     },
     "tables_ahead_or_behind": {
       "consumables": 3,
-      "evidence": 93
+      "evidence": 163
     },
     "summary": "Local copy is ahead of the last pushed snapshot; unpushed records are accumulating locally."
   }
